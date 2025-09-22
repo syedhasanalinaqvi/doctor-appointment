@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor Appointment</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">Doctor Appointment</div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Services</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Doctor Appointment</h1>
+    <p>Book your appointment with ease!</p>
+    <form id="appointmentForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10,15}" required />
+      <input type="date" id="date" required />
+      <input type="submit" value="Book Appointment" />
+    </form>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <p class="subtitle">We know managing your health can be stressful, so we have everything in one place!</p>
+    <div class="service-cards">
+      <div class="card">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.M43am8fEkgGDct75ZKgVhQHaFi?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Health Care">
+        <h3>Health Care</h3>
+        <p>Time: 08:00 PM</p>
+        <p>Doctor: Dr. John Doe</p>
+      </div>
+
+      <div class="card">
+        <img src="https://wallpapers.com/images/hd/dental-background-1920-x-1080-mo1wdkxi9opqd61c.jpg" alt="Dental">
+        <h3>Dental</h3>
+        <p>Time: 08:00 PM</p>
+        <p>Doctor: Dr. John Doe</p>
+      </div>
+
+      <div class="card">
+        <img src="https://tse2.mm.bing.net/th/id/OIP.ECc_Wc2dSfszAYYuZVao2QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" alt="OPD">
+        <h3>OPD Services</h3>
+        <p>Time: 08:00 PM</p>
+        <p>Doctor: Dr. John Doe</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    © 2024 Doctor Appointment. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
